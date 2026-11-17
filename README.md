@@ -13,7 +13,6 @@
 ### 💁‍♂️ Connect with me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/yuzha)&nbsp;
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:davidzha712@gmail.com)&nbsp;
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/davidzha712)&nbsp;
 [![ORCID](https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white)](https://orcid.org/0000-0002-9013-1471)&nbsp;
 <img src="https://komarev.com/ghpvc/?username=davidzha712&style=for-the-badge&color=blue" alt="Profile views"/>
@@ -73,10 +72,10 @@ gantt
 
 | Project | Description |
 |---------|-------------|
-| [**digital-poststelle**](https://github.com/davidzha712/digital-poststelle) | Multimodal NLP email classifier for construction — BERT+BiLSTM, 92.3% accuracy. [CIB W78 2024](https://itc.scix.net/pdfs/w78-2024-paper_112.pdf) |
+| **digital-poststelle** | Multimodal NLP email classifier for construction — BERT+BiLSTM, 92.3% accuracy. [CIB W78 2024](https://itc.scix.net/pdfs/w78-2024-paper_112.pdf) |
 | [**CondiNILM**](https://github.com/davidzha712/CondiNILM) | Conditioned multi-task learning framework for non-intrusive load monitoring |
 | [**ViT-HyperSense**](https://github.com/davidzha712/ViT-HyperSense) | Systematic hyperparameter sensitivity analysis of Vision Transformers with Optuna |
-| [**ARPL-MRI**](https://github.com/davidzha712/ARPL-MRI) | Adversarial Reciprocal Points Learning for MRI Open Set Recognition |
+| **ARPL-MRI** | Adversarial Reciprocal Points Learning for MRI Open Set Recognition |
 
 #### AI Tools & MCP Servers
 
@@ -111,6 +110,3 @@ gantt
 <!--START_SECTION:waka-->
 <!--END_SECTION:waka-->
 
----
-
-<p align="center"><i>Open to collaboration on ML research, AI tooling, and data infrastructure projects.</i></p>
