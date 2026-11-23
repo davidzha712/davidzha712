@@ -38,6 +38,12 @@ M.Sc. Applied Computer Science · Ruhr University Bochum · 2024
 
 B.Sc. Internet of Things Engineering · Beijing University of Technology · 2016
 
+## Selected credentials
+
+- [Neo4j & Generative AI Certification](https://graphacademy.neo4j.com/c/7820611f-92d3-49f5-b971-a96d8c480e9c) · Neo4j · Nov 2026
+- [Hugging Face Agents Course — Certificate of Excellence](https://huggingface.co/datasets/agents-course/final-certificates/resolve/main/certificates/davidzha1994/2026-11-19.png) · Hugging Face · Course completion · Nov 2026
+- Anthropic · Technical course completions · Sep 2026: [Building with the Claude API](https://verify.skilljar.com/c/jbcuifncgxus) and [Model Context Protocol: Advanced Topics](https://verify.skilljar.com/c/tsea4rs9mm9q)
+
 ## Connect
 
 [LinkedIn](https://www.linkedin.com/in/yuzha/) · [ORCID](https://orcid.org/0000-0002-9013-1471)
