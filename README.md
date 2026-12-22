@@ -1,6 +1,6 @@
 # Yu Zha
 
-**Senior Full-Stack AI Engineer · Agentic AI & Solution Architecture · BI & Data Engineering**
+**Senior AI & Data Platform Architect · LLM Platforms · Data Warehouse · Web Applications**
 
 Based in Germany. I take responsibility for solution architecture and hands-on delivery across AI applications, full-stack software and data platforms, turning business requirements into system boundaries, integration choices and working software.
 
